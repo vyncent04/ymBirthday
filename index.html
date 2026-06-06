@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 19th Birthday!</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<section id="page1" class="page active">
+
+
+<div class="hero">
+
+    <h1>🎂 Happy 19th Birthday, Ding! 🎂</h1>
+
+    <img src="images/img1.jpg" alt="Sister Photo" class="hero-image">
+
+    <p class="subtitle">
+        I prepared something special for you ❤️
+    </p>
+
+    <button onclick="nextPage(2)">
+        Begin Journey ✨
+    </button>
+
+<button id="musicBtn"
+        class="music-control"
+        onclick="toggleMusic()">🎵
+</button>
+
+</div>
+
+
+</section>
+
+<section id="page2" class="page">
+
+
+<h2>📸Memories📸</h2>
+
+<div class="gallery-container">
+
+    <img src="images/img1.jpg" alt="">
+    <img src="images/im2.jpg" alt="">
+    <img src="images/img4.jpg" alt="">
+
+</div>
+
+<button onclick="nextPage(3)">
+    Continue →
+</button>
+
+
+</section>
+
+<section id="page3" class="page">
+
+
+<h2>❤️ 19 Reasons You're Amazing</h2>
+
+<div class="cards">
+
+    <div class="card">1. You always support our family.</div>
+    <div class="card">2. You make people smile.</div>
+    <div class="card">3. You're hardworking.</div>
+    <div class="card">4. You're kind.</div>
+    <div class="card">5. You're funny.</div>
+    <div class="card">6. You're strong.</div>
+    <div class="card">7. You're caring.</div>
+    <div class="card">8. You're talented.</div>
+    <div class="card">9. You're thoughtful.</div>
+    <div class="card">10. You're creative.</div>
+    <div class="card">11. You're inspiring.</div>
+    <div class="card">12. You're honest.</div>
+    <div class="card">13. You're dependable.</div>
+    <div class="card">14. You're brave.</div>
+    <div class="card">15. You're cute.</div>
+    <div class="card">16. You're generous.</div>
+    <div class="card">17. You're smart.</div>
+    <div class="card">18. Thank you for believing in me.</div>
+    <div class="card">19. You're the best sister ever ❤️</div>
+
+</div>
+
+<button onclick="nextPage(4)">
+    Continue →
+</button>
+
+
+</section>
+
+<section id="page4" class="page">
+
+
+<h1>💌 A Letter For You</h1>
+
+  <p id="typewriter"></p>
+<button onclick="nextPage(5)">
+    One Last Surprise 🎁
+</button>
+
+</section>
+
+<section id="page5" class="page">
+
+
+<h1>🎉 HAPPY 19TH BIRTHDAY! 🎉</h1>
+
+<p>
+    May all your dreams come true ❤️
+</p>
+
+<button onclick="celebrate()">
+    Celebrate 🎂
+</button>
+
+<footer>
+    Made with ❤️ by your brother.
+</footer>   
+</section>
+
+<audio id="bgMusic" loop>
+    <source src="music/bday.mp3" type="audio/mpeg">
+</audio>
+
+
+<script src="script.js"></script>
+
+
+</body>
